@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabular-ml-lab1"
+version = "0.1.0"
+description = "Лабораторная работа №1: базовый ML-пайплайн на табличных данных"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=6.29",
+    "jupyter>=1.1",
+    "kagglehub>=0.3.12",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.6",
+    "seaborn>=0.13",
+]
+
+[tool.setuptools]
+py-modules = []

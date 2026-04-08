@@ -1,0 +1,14 @@
+.DS_Store
+
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+
+.venv/
+tabular_ml/.venv/
+
+*.log
+
+*.egg-info/
+uv.lock
