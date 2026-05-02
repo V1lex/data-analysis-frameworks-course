@@ -11,8 +11,13 @@ requires-python = ">=3.11"
 dependencies = [
     "ipykernel>=6.29",
     "jupyter>=1.1",
+    "matplotlib>=3.9",
     "openpyxl>=3.1",
     "pandas>=2.2",
+    "PyWavelets>=1.8",
+    "scipy>=1.14",
+    "seaborn>=0.13",
+    "statsmodels>=0.14",
 ]
 
 [tool.setuptools]
