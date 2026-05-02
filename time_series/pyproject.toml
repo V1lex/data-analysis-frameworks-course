@@ -18,6 +18,7 @@ dependencies = [
     "scipy>=1.14",
     "seaborn>=0.13",
     "statsmodels>=0.14",
+    "tsfresh>=0.21",
 ]
 
 [tool.setuptools]
