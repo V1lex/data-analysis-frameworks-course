@@ -17,7 +17,9 @@ dependencies = [
     "PyWavelets>=1.8",
     "scipy>=1.14",
     "seaborn>=0.13",
+    "scikit-learn>=1.5",
     "statsmodels>=0.14",
+    "optuna>=4.0",
     "tsfresh>=0.21",
 ]
 
