@@ -1,0 +1,79 @@
+# Лабораторная работа №3
+
+## Изображения и видео
+
+## Цель
+
+Извлечь существующую визуализированную разметку объектов из видео `output.mp4`, сохранить найденные bounding box'ы в формате COCO, сравнить качество извлечения с оригинальной разметкой по IoU, обучить модель детекции объектов на основе `torchvision.models.detection` и оценить ее качество по mAP.
+
+## Что сделано в работе
+
+В ноутбуке выполнен первый этап работы:
+
+1. Проверены исходные данные: наличие `input.mp4`, `output.mp4` и `annotations.xml`, базовые параметры двух видео и согласованность `input.mp4` с `output.mp4` по числу кадров, FPS и размеру кадра.
+
+## Структура каталога
+
+- [notebook.ipynb](./notebook.ipynb) - основное решение лабораторной работы
+- [pyproject.toml](./pyproject.toml) - зависимости проекта
+- [data/raw/input.mp4](./data/raw/input.mp4) - исходное видео без bounding box'ов
+- [data/raw/output.mp4](./data/raw/output.mp4) - видео с визуализацией чужой разметки
+- [data/raw/annotations.xml](./data/raw/annotations.xml) - оригинальная разметка для проверки качества извлечения
+
+## Установка зависимостей
+
+### Вариант 1: через `pip`
+
+```bash
+cd computer_vision
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -e .
+```
+
+Если нужен отдельный kernel для Jupyter:
+
+```bash
+python -m ipykernel install --user --name computer-vision-lab3
+```
+
+### Вариант 2: через `uv`
+
+```bash
+cd computer_vision
+uv venv
+uv sync
+```
+
+Если нужен отдельный kernel для Jupyter:
+
+```bash
+uv run python -m ipykernel install --user --name computer-vision-lab3
+```
+
+## Запуск ноутбука
+
+После установки через `pip`:
+
+```bash
+jupyter notebook
+```
+
+После установки через `uv`:
+
+```bash
+uv run jupyter notebook
+```
+
+Затем нужно открыть [notebook.ipynb](./notebook.ipynb).
+
+## Данные
+
+Исходные файлы лежат в [data/raw](./data/raw):
+
+- `input.mp4` - оригинальное видео без отрисованных bbox
+- `output.mp4` - видео с визуализированной разметкой
+- `annotations.xml` - оригинальная разметка для расчета IoU
+
+Промежуточные кадры, COCO-аннотации, метрики, графики, веса модели и финальные видео будут добавляться в каталог лабораторной по мере выполнения следующих этапов.
