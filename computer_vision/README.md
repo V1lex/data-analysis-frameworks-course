@@ -17,6 +17,7 @@
 5. Извлечены bbox первым методом на основе разницы между кадрами `input.mp4` и `output.mp4`; результат сохранен в формате COCO.
 6. Извлечены bbox вторым методом на основе HSV-маски цветных элементов разметки; результат сохранен в формате COCO.
 7. Извлечены bbox третьим методом на основе контуров границ на изображении разницы; результат сохранен в формате COCO.
+8. Извлечены bbox четвертым методом на основе готовой модели YOLO; результат сохранен в формате COCO.
 
 ## Структура каталога
 
@@ -29,6 +30,7 @@
 - [data/annotations/method_diff_coco.json](./data/annotations/method_diff_coco.json) - извлеченная разметка методом разницы кадров в формате COCO
 - [data/annotations/method_hsv_coco.json](./data/annotations/method_hsv_coco.json) - извлеченная разметка методом HSV-маски в формате COCO
 - [data/annotations/method_contours_coco.json](./data/annotations/method_contours_coco.json) - извлеченная разметка методом контуров в формате COCO
+- [data/annotations/method_yolo_coco.json](./data/annotations/method_yolo_coco.json) - извлеченная разметка методом YOLO в формате COCO
 
 ## Установка зависимостей
 
