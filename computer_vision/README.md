@@ -16,6 +16,7 @@
 4. Оригинальная XML-разметка сохранена в формате COCO с описанием изображений, bbox-аннотаций и категорий объектов.
 5. Извлечены bbox первым методом на основе разницы между кадрами `input.mp4` и `output.mp4`; результат сохранен в формате COCO.
 6. Извлечены bbox вторым методом на основе HSV-маски цветных элементов разметки; результат сохранен в формате COCO.
+7. Извлечены bbox третьим методом на основе контуров границ на изображении разницы; результат сохранен в формате COCO.
 
 ## Структура каталога
 
@@ -27,6 +28,7 @@
 - [data/annotations/original_annotations_coco.json](./data/annotations/original_annotations_coco.json) - оригинальная разметка в формате COCO
 - [data/annotations/method_diff_coco.json](./data/annotations/method_diff_coco.json) - извлеченная разметка методом разницы кадров в формате COCO
 - [data/annotations/method_hsv_coco.json](./data/annotations/method_hsv_coco.json) - извлеченная разметка методом HSV-маски в формате COCO
+- [data/annotations/method_contours_coco.json](./data/annotations/method_contours_coco.json) - извлеченная разметка методом контуров в формате COCO
 
 ## Установка зависимостей
 
