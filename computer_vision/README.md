@@ -18,7 +18,8 @@
 6. Извлечены bbox вторым методом на основе HSV-маски цветных элементов разметки; результат сохранен в формате COCO.
 7. Извлечены bbox третьим методом на основе контуров границ на изображении разницы; результат сохранен в формате COCO.
 8. Извлечены bbox четвертым методом на основе готовой модели YOLO; результат сохранен в формате COCO.
-9. Четыре метода извлечения bbox сравнены с оригинальной COCO-разметкой по IoU; выбран лучший метод и сохранена итоговая извлеченная разметка.
+9. Извлечены bbox пятым методом на основе заданных цветов визуализированных рамок; результат сохранен в формате COCO.
+10. Пять методов извлечения bbox сравнены с оригинальной COCO-разметкой по IoU; выбран лучший метод и сохранена итоговая извлеченная разметка.
 
 ## Структура каталога
 
@@ -32,6 +33,7 @@
 - [data/annotations/method_hsv_coco.json](./data/annotations/method_hsv_coco.json) - извлеченная разметка методом HSV-маски в формате COCO
 - [data/annotations/method_contours_coco.json](./data/annotations/method_contours_coco.json) - извлеченная разметка методом контуров в формате COCO
 - [data/annotations/method_yolo_coco.json](./data/annotations/method_yolo_coco.json) - извлеченная разметка методом YOLO в формате COCO
+- [data/annotations/method_lines_coco.json](./data/annotations/method_lines_coco.json) - извлеченная разметка методом заданных цветов визуализированных рамок в формате COCO
 - [data/annotations/final_extracted_coco.json](./data/annotations/final_extracted_coco.json) - итоговая извлеченная разметка в формате COCO
 - [outputs/metrics/bbox_extraction_metrics.csv](./outputs/metrics/bbox_extraction_metrics.csv) - метрики сравнения методов извлечения bbox
 
