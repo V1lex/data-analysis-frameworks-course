@@ -20,6 +20,7 @@
 8. Извлечены bbox четвертым методом на основе готовой модели YOLO; результат сохранен в формате COCO.
 9. Извлечены bbox пятым методом на основе заданных цветов визуализированных рамок; результат сохранен в формате COCO.
 10. Пять методов извлечения bbox сравнены с оригинальной COCO-разметкой по IoU; выбран лучший метод и сохранена итоговая извлеченная разметка.
+11. Подготовлен train/val split для обучения детектора на оригинальной COCO-разметке.
 
 ## Структура каталога
 
@@ -35,6 +36,9 @@
 - [data/annotations/method_yolo_coco.json](./data/annotations/method_yolo_coco.json) - извлеченная разметка методом YOLO в формате COCO
 - [data/annotations/method_lines_coco.json](./data/annotations/method_lines_coco.json) - извлеченная разметка методом заданных цветов визуализированных рамок в формате COCO
 - [data/annotations/final_extracted_coco.json](./data/annotations/final_extracted_coco.json) - итоговая извлеченная разметка в формате COCO
+- [data/dataset/train_original_coco.json](./data/dataset/train_original_coco.json) - обучающая часть оригинальной COCO-разметки
+- [data/dataset/val_original_coco.json](./data/dataset/val_original_coco.json) - валидационная часть оригинальной COCO-разметки
+- [data/dataset/dataset_split.json](./data/dataset/dataset_split.json) - список кадров train/val split
 - [outputs/metrics/bbox_extraction_metrics.csv](./outputs/metrics/bbox_extraction_metrics.csv) - метрики сравнения методов извлечения bbox
 
 ## Установка зависимостей
