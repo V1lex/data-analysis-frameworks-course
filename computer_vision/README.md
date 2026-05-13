@@ -21,6 +21,7 @@
 9. Извлечены bbox пятым методом на основе заданных цветов визуализированных рамок; результат сохранен в формате COCO.
 10. Пять методов извлечения bbox сравнены с оригинальной COCO-разметкой по IoU; выбран лучший метод и сохранена итоговая извлеченная разметка.
 11. Подготовлен train/val split для обучения детектора на оригинальной COCO-разметке.
+12. Добавлен этап обучения Faster R-CNN из `torchvision.models.detection` на оригинальной разметке с validation loss, графиком потерь и early stopping.
 
 ## Структура каталога
 
@@ -40,6 +41,9 @@
 - [data/dataset/val_original_coco.json](./data/dataset/val_original_coco.json) - валидационная часть оригинальной COCO-разметки
 - [data/dataset/dataset_split.json](./data/dataset/dataset_split.json) - список кадров train/val split
 - [outputs/metrics/bbox_extraction_metrics.csv](./outputs/metrics/bbox_extraction_metrics.csv) - метрики сравнения методов извлечения bbox
+- [outputs/metrics/detection_training_history.csv](./outputs/metrics/detection_training_history.csv) - история обучения детектора
+- [outputs/figures/detection_training_loss.png](./outputs/figures/detection_training_loss.png) - график train/val loss
+- [outputs/checkpoints/fasterrcnn_original_best.pt](./outputs/checkpoints/fasterrcnn_original_best.pt) - лучший чекпоинт обученного детектора
 
 ## Установка зависимостей
 
