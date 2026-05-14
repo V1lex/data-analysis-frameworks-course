@@ -22,6 +22,7 @@
 10. Пять методов извлечения bbox сравнены с оригинальной COCO-разметкой по IoU; выбран лучший метод и сохранена итоговая извлеченная разметка.
 11. Подготовлен train/val split для обучения детектора на оригинальной COCO-разметке.
 12. Добавлен этап обучения Faster R-CNN из `torchvision.models.detection` на оригинальной разметке с validation loss, графиком потерь и early stopping.
+13. Добавлен этап оценки обученного Faster R-CNN на валидационной выборке по mAP с сохранением метрик и предсказаний модели.
 
 ## Структура каталога
 
@@ -42,8 +43,10 @@
 - [data/dataset/dataset_split.json](./data/dataset/dataset_split.json) - список кадров train/val split
 - [outputs/metrics/bbox_extraction_metrics.csv](./outputs/metrics/bbox_extraction_metrics.csv) - метрики сравнения методов извлечения bbox
 - [outputs/metrics/detection_training_history.csv](./outputs/metrics/detection_training_history.csv) - история обучения детектора
+- [outputs/metrics/detection_map_metrics.csv](./outputs/metrics/detection_map_metrics.csv) - mAP-метрики обученного детектора на validation
 - [outputs/figures/detection_training_loss.png](./outputs/figures/detection_training_loss.png) - график train/val loss
 - [outputs/checkpoints/fasterrcnn_original_best.pt](./outputs/checkpoints/fasterrcnn_original_best.pt) - лучший чекпоинт обученного детектора
+- [data/annotations/model_val_predictions_coco.json](./data/annotations/model_val_predictions_coco.json) - предсказания обученного детектора на validation в COCO-подобном формате
 
 ## Установка зависимостей
 
