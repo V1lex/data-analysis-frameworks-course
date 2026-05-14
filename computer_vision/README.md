@@ -23,6 +23,7 @@
 11. Подготовлен train/val split для обучения детектора на оригинальной COCO-разметке.
 12. Добавлен этап обучения Faster R-CNN из `torchvision.models.detection` на оригинальной разметке с validation loss, графиком потерь и early stopping.
 13. Добавлен этап оценки обученного Faster R-CNN на валидационной выборке по mAP с сохранением метрик и предсказаний модели.
+14. Добавлен этап визуализации результатов детектора: сохраняются удачные и ошибочные validation-кадры с оригинальными bbox и предсказаниями модели.
 
 ## Структура каталога
 
@@ -45,6 +46,7 @@
 - [outputs/metrics/detection_training_history.csv](./outputs/metrics/detection_training_history.csv) - история обучения детектора
 - [outputs/metrics/detection_map_metrics.csv](./outputs/metrics/detection_map_metrics.csv) - mAP-метрики обученного детектора на validation
 - [outputs/figures/detection_training_loss.png](./outputs/figures/detection_training_loss.png) - график train/val loss
+- [outputs/figures/detection_examples](./outputs/figures/detection_examples) - визуализации удачных и ошибочных детекций
 - [outputs/checkpoints/fasterrcnn_original_best.pt](./outputs/checkpoints/fasterrcnn_original_best.pt) - лучший чекпоинт обученного детектора
 - [data/annotations/model_val_predictions_coco.json](./data/annotations/model_val_predictions_coco.json) - предсказания обученного детектора на validation в COCO-подобном формате
 
