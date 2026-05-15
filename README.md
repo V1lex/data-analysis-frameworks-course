@@ -17,6 +17,12 @@
 - [time_series/pyproject.toml](./time_series/pyproject.toml) — зависимости проекта
 - [time_series/data/have_fun.xlsx](./time_series/data/have_fun.xlsx) — исходный Excel-файл для лабораторной работы
 
+### Лабораторная работа №3: изображения и видео
+
+- [computer_vision/notebook.ipynb](./computer_vision/notebook.ipynb) — основной Jupyter Notebook с пайплайном компьютерного зрения
+- [computer_vision/README.md](./computer_vision/README.md) — описание лабораторной работы, шагов запуска и зависимостей
+- [computer_vision/pyproject.toml](./computer_vision/pyproject.toml) — зависимости проекта
+
 ## Запуск
 
 У каждой лабораторной работы отдельный каталог, виртуальное окружение и `pyproject.toml`. Команды установки зависимостей и запуска ноутбука находятся в `README.md` соответствующего каталога.
