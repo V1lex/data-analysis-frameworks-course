@@ -1,0 +1,13 @@
+data/frames/input/*
+data/frames/output/*
+!data/frames/input/.gitkeep
+!data/frames/output/.gitkeep
+
+data/dataset/*
+!data/dataset/.gitkeep
+
+outputs/videos/*
+outputs/checkpoints/*
+!outputs/videos/.gitkeep
+!outputs/videos/model_predictions_full_video.mp4
+!outputs/checkpoints/.gitkeep
