@@ -24,6 +24,7 @@
 12. Добавлен этап обучения Faster R-CNN из `torchvision.models.detection` на оригинальной разметке с validation loss, графиком потерь и early stopping.
 13. Добавлен этап оценки обученного Faster R-CNN на валидационной выборке по mAP с сохранением метрик и предсказаний модели.
 14. Добавлен этап визуализации результатов детектора: сохраняются удачные и ошибочные validation-кадры с оригинальными bbox и предсказаниями модели.
+15. Добавлен этап формирования итогового видео с предсказаниями обученной Faster R-CNN модели через OpenCV.
 
 ## Структура каталога
 
@@ -47,8 +48,10 @@
 - [outputs/metrics/detection_map_metrics.csv](./outputs/metrics/detection_map_metrics.csv) - mAP-метрики обученного детектора на validation
 - [outputs/figures/detection_training_loss.png](./outputs/figures/detection_training_loss.png) - график train/val loss
 - [outputs/figures/detection_examples](./outputs/figures/detection_examples) - визуализации удачных и ошибочных детекций
-- [outputs/checkpoints/fasterrcnn_original_best.pt](./outputs/checkpoints/fasterrcnn_original_best.pt) - лучший чекпоинт обученного детектора
+- [outputs/videos/model_predictions_full_video.mp4](./outputs/videos/model_predictions_full_video.mp4) - итоговое видео с предсказаниями обученной Faster R-CNN модели
+- [outputs/checkpoints/fasterrcnn_mobilenet_v3_large_fpn_highres_best.pt](./outputs/checkpoints/fasterrcnn_mobilenet_v3_large_fpn_highres_best.pt) - лучший чекпоинт обученного детектора
 - [data/annotations/model_val_predictions_coco.json](./data/annotations/model_val_predictions_coco.json) - предсказания обученного детектора на validation в COCO-подобном формате
+- [data/annotations/model_full_video_predictions_coco.json](./data/annotations/model_full_video_predictions_coco.json) - предсказания обученного детектора на всех кадрах `input.mp4`
 
 ## Установка зависимостей
 
@@ -106,4 +109,4 @@ uv run jupyter notebook
 - `output.mp4` - видео с визуализированной разметкой
 - `annotations.xml` - оригинальная разметка для расчета IoU
 
-Промежуточные кадры, COCO-аннотации, метрики, графики, веса модели и финальные видео будут добавляться в каталог лабораторной по мере выполнения следующих этапов.
+Промежуточные кадры, COCO-аннотации, метрики, графики, веса модели и финальные видео создаются в каталоге лабораторной при выполнении ноутбука.

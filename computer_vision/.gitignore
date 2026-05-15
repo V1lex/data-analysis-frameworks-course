@@ -9,4 +9,5 @@ data/dataset/*
 outputs/videos/*
 outputs/checkpoints/*
 !outputs/videos/.gitkeep
+!outputs/videos/model_predictions_full_video.mp4
 !outputs/checkpoints/.gitkeep
